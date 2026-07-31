@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "host": "smtp.qq.com",
+  "port": 465,
+  "security": "ssl",
+  "username": "your_email@qq.com",
+  "password": "your_smtp_authorization_code",
+  "senderName": "LibrAI Nexus",
+  "senderEmail": "your_email@qq.com"
+}

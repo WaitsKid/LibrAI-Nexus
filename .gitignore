@@ -1,0 +1,44 @@
+# Local configuration and credentials
+Config/database.json
+Config/email.json
+Config/ai_agent.json
+ai_agent/.env
+
+# Qt / CMake build output
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.ninja
+.ninja_*
+
+# Qt Creator / CLion / VS Code
+*.user
+*.user.*
+.idea/
+.vscode/
+.qmlls.ini
+
+# Python runtime files
+ai_agent/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime data and logs
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
